@@ -59,5 +59,5 @@ I will write a django REST API that will expose a function which will remove a l
 ### Provide metrics on use for licenses to help the SPDX legal team propose licenses which should be on the SPDX license list.
 
 # Flow:
-file:///home/superman/Desktop/flow.png
+
 
