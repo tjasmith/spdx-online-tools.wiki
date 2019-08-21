@@ -58,6 +58,7 @@ If the verification of whether the license is already present prior to adding it
 I will write a django REST API that will expose a function which will remove a license reference and update the aliases.
 ### Provide metrics on use for licenses to help the SPDX legal team propose licenses which should be on the SPDX license list.
 
-# Flow:
+# Work done:
+
 
 
