@@ -59,6 +59,32 @@ I will write a django REST API that will expose a function which will remove a l
 ### Provide metrics on use for licenses to help the SPDX legal team propose licenses which should be on the SPDX license list.
 
 # Work done:
+Pull requests made:
+* https://github.com/spdx/spdx-online-tools/pull/124
+* https://github.com/spdx/spdx-online-tools/pull/129
+* https://github.com/spdx/spdx-online-tools/pull/133
+
+* Discuss project requirements
+* Establish work plan moving forward
+* Do necessary research on tools that could be of help
+* Read the Github API documentation
+* Design and code a django model to store requests for new license namespaces
+* Write function utilities for connection to the spdx license repo
+* Design and code jinja form that will allow users to save items to the above model
+* Implement a function that can check if a license text has already been registered or if license text is already an the SPDX License List
+* Add a post_save signal on the django model, so that after saving a license namespace request, a pull request is submitted on the github repo
+* Implement function to check if a license already exists in our repo or if it is already registered in the SPDX license list
+* Write function to display accepted requests on our tool
+* Design and implement a table on the front-end to display submitted license namespaces requests on the frontend
+* Implement a function to Promote a license to the license list
+* Implement a function to archive a license namespace
+* Add edit submitted license namespace functionality
+* This will also update the created license namespace on the repo, so that before validating, the admin knows whether it has been archived or not
+* Write tests for all functionalities
+
+
+
+
 
 
 
