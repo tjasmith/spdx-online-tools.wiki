@@ -92,6 +92,8 @@ How to use/Demo:
 Submit the license namespace request
 * This will display the modal below, for success:
 ![](https://github.com/tjasmith/gsoc19images/blob/master/004.png)
+* An issue will also be created at this repo: https://github.com/spdx/license-namespace-test
+![](https://github.com/tjasmith/gsoc19images/blob/master/012.png)
 * Navigate to license namespace -> license requests. Here, you will see the newly created license namespace listed, as shown below:
 ![](https://github.com/tjasmith/gsoc19images/blob/master/005.png)
 * you can have a closer look at this license namespace's xml
@@ -102,6 +104,8 @@ Submit the license namespace request
 ![](https://github.com/tjasmith/gsoc19images/blob/master/008.png)
 * You can check the license list to see if the license namespace was successfully promoted:
 ![](https://github.com/tjasmith/gsoc19images/blob/master/009.png)
+* You can also check if the corresponding issue was created at this repo: https://github.com/spdx/TEST-LicenseList-XML
+![](https://github.com/tjasmith/gsoc19images/blob/master/013.png)
 * You can also archive a license namespace:
 ![](https://github.com/tjasmith/gsoc19images/blob/master/010.png)
 * and in the list of archived license namespaces, you can see the archived items:
