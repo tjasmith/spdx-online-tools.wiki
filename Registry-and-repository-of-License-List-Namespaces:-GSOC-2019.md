@@ -82,6 +82,31 @@ Pull requests made:
 * This will also update the created license namespace on the repo, so that before validating, the admin knows whether it has been archived or not
 * Write tests for all functionalities
 
+How to use/Demo:
+* Go to license namespace requests sub-menu on the license namespaces menu dropdown
+![](https://github.com/tjasmith/gsoc19images/blob/master/001.png)
+* This will open the page below:
+![](https://github.com/tjasmith/gsoc19images/blob/master/002.png)
+* Fill in the form as shown in the image below:
+![](https://github.com/tjasmith/gsoc19images/blob/master/003.png)
+Submit the license namespace request
+* This will display the modal below, for success:
+![](https://github.com/tjasmith/gsoc19images/blob/master/004.png)
+* Navigate to license namespace -> license requests. Here, you will see the newly created license namespace listed, as shown below:
+![](https://github.com/tjasmith/gsoc19images/blob/master/005.png)
+* you can have a closer look at this license namespace's xml
+![](https://github.com/tjasmith/gsoc19images/blob/master/006.png)
+* You can promote this namespace request to the license request list, 
+![](https://github.com/tjasmith/gsoc19images/blob/master/007.png)
+* After promoting the license namespace successfully, if you refresh the page, you won't be able to re-submit the same license namespace:
+![](https://github.com/tjasmith/gsoc19images/blob/master/008.png)
+* You can check the license list to see if the license namespace was successfully promoted:
+![](https://github.com/tjasmith/gsoc19images/blob/master/009.png)
+* You can also archive a license namespace:
+![](https://github.com/tjasmith/gsoc19images/blob/master/010.png)
+* and in the list of archived license namespaces, you can see the archived items:
+![](https://github.com/tjasmith/gsoc19images/blob/master/011.png)
+
 
 
 
